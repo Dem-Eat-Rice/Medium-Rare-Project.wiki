@@ -1,11 +1,11 @@
 # Minimum Viable Product Feature List
 
 ## 1. Stories
-* 
-*
-*
+* Allows users to browse through a feed of the latest stories. 
+* Allows users to search through stories.
+* Allows users to sort through stories.
 ## 2. Commenting on stories
-*
+* 
 *
 *
 ## 3. Follows and feed
