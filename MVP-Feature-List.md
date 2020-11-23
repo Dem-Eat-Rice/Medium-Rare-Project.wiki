@@ -10,11 +10,11 @@
 * Allows users to edit their comment.
 ## 3. Follows and feed
 * Allows users to follow an author.
-* 
+* Allows users to follow specific tags.
 *
 ## 4. Likes
-*
-*
-*
+* Allows users to like stories.
+* Allows users to like authors.
+* 
 ## Bonus: Topics/categories - Meat to Veggie side 
 ## Bonus: Bookmarks 
