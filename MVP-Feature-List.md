@@ -9,8 +9,8 @@
 * Allows users to delete their comment.
 * Allows users to edit their comment.
 ## 3. Follows and feed
-*
-*
+* Allows users to follow an author.
+* 
 *
 ## 4. Likes
 *
