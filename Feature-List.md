@@ -16,6 +16,5 @@
 *
 *
 *
-## Bonus: Topics/categories
-## Bonus: Bookmarks
-## Extra Bonus: Meat to Veggie side 
+## Bonus: Topics/categories - Meat to Veggie side 
+## Bonus: Bookmarks 
