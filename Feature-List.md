@@ -1,4 +1,4 @@
-# Feature List
+# Minimal Viable Product Feature List
 
 ## 1. Stories
 * 
