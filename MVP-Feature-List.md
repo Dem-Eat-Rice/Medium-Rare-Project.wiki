@@ -17,4 +17,4 @@
 * Allows users to like authors.
 * 
 ## Bonus: Topics/categories - Meat to Veggie side 
-## Bonus: Bookmarks 
+## Bonus: Bookmarks - Last viewed articles
