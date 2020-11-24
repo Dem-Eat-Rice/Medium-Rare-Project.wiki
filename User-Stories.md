@@ -11,6 +11,9 @@ As a user who is not logged in, I want to be able to log in using a form located
 * Where should the user be redirected after logging in?
     * User will be redirected to /stories
 
+* What happens if the user doesn't exist yet?
+    * The message "sign up sucka" will appear with an a link to /sign-up
+
 ### Acceptance Criteria
 1. "   "
     * "   "
