@@ -9,7 +9,7 @@ As a user who is not logged in, I want to be able to log in using a form located
     * User will login through /login
 
 * Where should the user be redirected after logging in?
-    * User will be redirected to /my-feed
+    * User will be redirected to /stories
 
 ### Acceptance Criteria
 1. "   "
