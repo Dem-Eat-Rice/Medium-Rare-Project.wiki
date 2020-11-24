@@ -36,5 +36,5 @@ As a user who is not logged in, I want to be able to log in using a form located
 As a user regardless of logged in or not, I want to see all the stories that users have created in Medium Rare as a list on the homepage, so I can read all about delicious food!
 
 ### Questions
-* What will require the user to log in or make an account?
+* Will the user be required to log in to view stories?
     * User will be required to log in or create an account if they want to interact with any content on the app.
