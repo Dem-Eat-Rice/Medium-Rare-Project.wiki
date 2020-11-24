@@ -4,13 +4,10 @@ As a user who is not logged in, I want to be able to log in using a form located
 ### Questions
 * Will the user use an email or username to login?
     * User will login using a username combined with a password
-
 * What routes will we use to login?
     * User will login through /login
-
 * Where should the user be redirected after logging in?
     * User will be redirected to /stories
-
 * What happens if the user doesn't exist yet?
     * The message "sign up sucka" will appear with an a link to /sign-up
 
@@ -24,6 +21,7 @@ As a user who is not logged in, I want to be able to log in using a form located
 ### Questions
 * "   "
     * "   "
+
 ### Acceptance Criteria
 1. "   "
     * "   "
@@ -49,7 +47,6 @@ As a logged in user, I want to create stories about delicious meat.
 ### Questions
 * Will the user be required to log in to create a story?
     * User will be required to log in or create an account if they want to create a new story.
-
 * Will the user be able to make a story title that has already been used?
     * User will be able to create story titles regardless of whether or not they have been used before.
 
@@ -57,3 +54,14 @@ As a logged in user, I want to create stories about delicious meat.
 1. Given that I am a user who is logged in
     * When I'm on the /create-stories route
     * Then there will be a form asking me to create a title, story, tags
+
+
+## Edit a story
+As a logged in user, I want to edit stories that belong to me.
+
+### Questions
+* What happens when a user tries to edit a story that doesn't belong to them
+    * The edit button will not be visible next to stories a user does not own.
+
+* 
+    *
