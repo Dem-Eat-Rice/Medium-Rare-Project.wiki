@@ -44,4 +44,16 @@ As a user regardless of logged in or not, I want to see all the stories that use
 
 
 ## Create a story
-As a logged in user, I want to create stories about 
+As a logged in user, I want to create stories about delicious meat.
+
+### Questions
+* Will the user be required to log in to create a story?
+    * User will be required to log in or create an account if they want to create a new story.
+
+* Will the user be able to make a story title that has already been used?
+    * User will be able to create story titles regardless of whether or not they have been used before.
+
+### Acceptance Criteria
+1. Given that I am a user who is logged in
+    * When I'm on the /create-stories route
+    * Then there will be a form asking me to create a title, story, tags
