@@ -8,6 +8,9 @@ As a user who is not logged in, I want to be able to log in using a form located
 * What routes will we use to login?
     * User will login through /login
 
+* Where should the user be redirected after logging in?
+    * User will be redirected to /my-feed
+
 ### Acceptance Criteria
 1. "   "
     * "   "
