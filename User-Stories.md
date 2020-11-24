@@ -31,3 +31,6 @@ As a user who is not logged in, I want to be able to log in using a form located
 ### Acceptance Criteria
 1. "   "
     * "   "
+
+## See all the Stories
+As a logged-in user, I want to see all the stories that users have created in Medium Rare as a list on the homepage, so I can read all about delicious food!
