@@ -33,4 +33,7 @@ As a user who is not logged in, I want to be able to log in using a form located
     * "   "
 
 ## See all the Stories
-As a logged-in user, I want to see all the stories that users have created in Medium Rare as a list on the homepage, so I can read all about delicious food!
+As a user regardless of logged in or not, I want to see all the stories that users have created in Medium Rare as a list on the homepage, so I can read all about delicious food!
+
+### Questions
+* 
