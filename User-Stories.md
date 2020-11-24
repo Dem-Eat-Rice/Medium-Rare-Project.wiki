@@ -2,39 +2,39 @@
 As a user who is not logged in, I want to be able to log in using a form located on a page to view my personalized feed and content.
 
 ### Questions
-    * Will the user use an email or username to login?
-        * User will login using a username combined with a password
+* Will the user use an email or username to login?
+    * User will login using a username combined with a password
 
-    * What routes will we use to login?
-        * User will login through /login
+* What routes will we use to login?
+    * User will login through /login
 
-    * Where should the user be redirected after logging in?
-        * User will be redirected to /stories
+* Where should the user be redirected after logging in?
+    * User will be redirected to /stories
 
-    * What happens if the user doesn't exist yet?
-        * The message "sign up sucka" will appear with an a link to /sign-up
+* What happens if the user doesn't exist yet?
+    * The message "sign up sucka" will appear with an a link to /sign-up
 
-    ### Acceptance Criteria
-    1. Given I am a user that is not logged in and
-        * When I'm on the /login route
-        * Then there will be a login form with an email and password field and a "Login" button to submit the form.
+### Acceptance Criteria
+1. Given I am a user that is not logged in and
+    * When I'm on the /login route
+    * Then there will be a login form with an email and password field and a "Login" button to submit the form.
     
 ## Sign up
 
-    ### Questions
+### Questions
+* "   "
     * "   "
-        * "   "
-    ### Acceptance Criteria
-    1. "   "
-        * "   "
+### Acceptance Criteria
+1. "   "
+    * "   "
 
 ## See all the Stories
 As a user regardless of logged in or not, I want to see all the stories that users have created in Medium Rare as a list on the homepage, so I can read all about delicious food!
 
-    ### Questions
-    * Will the user be required to log in to view stories?
-        * User will be required to log in or create an account if they want to interact with any content on the app.
+### Questions
+* Will the user be required to log in to view stories?
+    * User will be required to log in or create an account if they want to interact with any content on the app.
 
-    ### Acceptance Criteria
-    1. Given that I am a user who is not logged in
-        * When I'm on 
+### Acceptance Criteria
+1. Given that I am a user who is not logged in
+    * When I'm on 
