@@ -37,4 +37,5 @@ As a user regardless of logged in or not, I want to see all the stories that use
 
 ### Acceptance Criteria
 1. Given that I am a user who is not logged in
-    * When I'm on 
+    * When I'm on the /stories route
+    * Then there will be a form at the top of the page asking the user to log in or create an account, meanwhile stories are visible in the main page
