@@ -15,8 +15,10 @@ As a user who is not logged in, I want to be able to log in using a form located
     * The message "sign up sucka" will appear with an a link to /sign-up
 
 ### Acceptance Criteria
-1. "   "
-    * "   "
+1. Given I am a user that is not logged in and
+    * When I'm on the /login route
+    * Then there will be a login form with an email and password field and a "Login" button to submit the form.
+    
 
 
 
