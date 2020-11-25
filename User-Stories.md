@@ -72,8 +72,6 @@ As a logged in user, I want to edit stories that belong to me.
 ### Questions
 * What happens when a user tries to edit a story that doesn't belong to them
     * The edit button will not be visible next to stories a user does not own.
-* 
-    *
 
 ### Acceptance Criteria
 1. Given that I am a owner of a story
