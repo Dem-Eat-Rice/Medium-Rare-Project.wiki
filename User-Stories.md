@@ -90,3 +90,5 @@ As a logged in user, I want to delete stories that belong to me.
 
 * Where should the user go to delete a story?
     * User will navigate to /my-stories 'a' link in the navbar to delete stories or have the option to delete if their story is viewable on the main /stories route.
+
+### Acceptance Criteria
