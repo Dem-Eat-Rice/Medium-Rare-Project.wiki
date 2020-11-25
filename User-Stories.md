@@ -93,7 +93,6 @@ As a logged in user, I want to delete stories that belong to me.
 
 ### Acceptance Criteria
 1.
-    *
-    *
+    
 
 
