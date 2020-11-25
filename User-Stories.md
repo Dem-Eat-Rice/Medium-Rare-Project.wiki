@@ -16,6 +16,9 @@ As a user who is not logged in, I want to be able to log in using a form located
     * When I'm on the /login route
     * Then there will be a login form with an email and password field and a "Login" button to submit the form.
     
+
+
+
 ## Sign up
 
 ### Questions
@@ -25,6 +28,9 @@ As a user who is not logged in, I want to be able to log in using a form located
 ### Acceptance Criteria
 1. "   "
     * "   "
+
+
+
 
 ## See all the Stories
 As a user regardless of logged in or not, I want to see all the stories that users have created in Medium Rare as a list on the homepage, so I can read all about delicious food!
@@ -55,6 +61,10 @@ As a logged in user, I want to create stories about delicious meat.
     * When I'm on the /create-stories route
     * Then there will be a form asking me to create a title, story, tags
 
+2. When I try to submit a form creating my new story-----
+
+
+
 
 ## Edit a story
 As a logged in user, I want to edit stories that belong to me.
@@ -62,6 +72,10 @@ As a logged in user, I want to edit stories that belong to me.
 ### Questions
 * What happens when a user tries to edit a story that doesn't belong to them
     * The edit button will not be visible next to stories a user does not own.
-
 * 
     *
+
+### Acceptance Criteria
+1. Given that I am a owner of a story
+    * When I'm on the /my-stories route
+    * Then there will be an edit button located next to each of my stories
