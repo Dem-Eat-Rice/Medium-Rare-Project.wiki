@@ -77,3 +77,16 @@ As a logged in user, I want to edit stories that belong to me.
 1. Given that I am a owner of a story
     * When I'm on the /my-stories route
     * Then there will be an edit button located next to each of my stories
+
+
+
+
+## Delete a story
+As a logged in user, I want to delete stories that belong to me.
+
+### Questions
+* Will a user be able to undo a delete?
+    * There will not be a way to undo a delete, immediately after clicking the delete button a div will appear asking the user to confirm their decision.
+
+* Where should the user go to delete a story?
+    * User will navigate to /my-stories 'a' link in the navbar to delete stories or have the option to delete if their story is viewable on the main /stories route.
