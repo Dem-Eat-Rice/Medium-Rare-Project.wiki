@@ -1,5 +1,6 @@
 /login
-
+    * API Routes Used
+        * POST /api/session
 /sign-up
 
 /stories
