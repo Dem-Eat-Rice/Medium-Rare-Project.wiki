@@ -16,5 +16,5 @@
 * Allows users to like stories.
 * Allows users to like authors.
 * 
-## Bonus: Topics/categories - Meat to Veggie side 
+## Bonus: Topics/categories - Users can search for other users AND stories
 ## Bonus: Bookmarks - Last viewed articles
