@@ -1,14 +1,14 @@
-/login
+# /login
     * API Routes Used
          - POST /api/session
-/sign-up
+# /sign-up
 
-/stories
+# /stories
 		
-/searchPage
+# /searchPage
 	users, tags, stories
 	
-/profile
+# /profile
 
-/home
+# /home
   -has top 10 stories
