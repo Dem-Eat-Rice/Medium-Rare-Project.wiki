@@ -13,8 +13,29 @@ Users table:
 | updated at      | datetime  | not null              |
 
 Posts table: 
-* By User (foreign key to users ID)
-* title of post (text string)
-* body of post/article (text box with formatting)
-* likes (number tally of likes for the article)
+| Column Name | Data Type | Details                              |
+|-------------|-----------|--------------------------------------|
+| ID (pk)     | integer   | not null, primary key                |
+| author ID   | integer   | not null, foreign key to users table |
+| title       | string    | not null                             |
+| body        | text box  | not null                             |
+| created at  | datetime  | not null                             |
+| updated at  | datetime  | not null                             |
 
+Likes table:
+| Column Name | Data Type | Details                              |
+|-------------|-----------|--------------------------------------|
+| ID (pk)     | integer   | not null, primary key                |
+| userid      | integer   | not null, foreign key to users table |
+| post id     | integer   | not null, foreign key to posts table |
+| created at  | datetime  | not null                             |
+| updated at  | datetime  | not null                             |
+
+keywords table:
+| Column Name | Data Type | Details                              |
+|-------------|-----------|--------------------------------------|
+| ID (pk)     | integer   | not null, primary key                |
+| post id     | integer   | not null, foreign key to posts table |
+| keywords    | sting     | not null                             |
+| created at  | datetime  | not null                             |
+| updated at  | datetime  | not null                             |
