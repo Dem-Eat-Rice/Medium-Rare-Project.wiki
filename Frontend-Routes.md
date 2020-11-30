@@ -25,7 +25,12 @@ Navigation bar, list of stories, create story form, edit story form, like/unlike
 
 # /searchPage
 ### Searches users, tags, stories
-	
+Search bar, and a search button. User will be able to select what type of search they're wanting to conduct (user, tags, stories)
+* API Routes Used
+    * GET /api/stories
+    * GET /api/users
+    * GET /api/tags
+
 # /profile
 
 # /home
