@@ -32,6 +32,11 @@ Search bar, and a search button. User will be able to select what type of search
     * GET /api/tags
 
 # /profile
+Users first name, users last name, favorite tags, bio section, edit profile button, and a delete profile button
+* API Routes Used
+    * GET /api/users
+    * PUT /api/users
+    * DELETE /api/users
 
 # /home
   -has top 10 stories
