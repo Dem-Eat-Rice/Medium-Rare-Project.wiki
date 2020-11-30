@@ -3,8 +3,7 @@
 /sign-up
 
 /stories
-	-comments
-	
+		
 /searchPage
 	users, tags, stories
 	
