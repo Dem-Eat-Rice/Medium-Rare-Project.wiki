@@ -1,11 +1,12 @@
 Schema for PostgresQL using Sequelize ORM.
 
 Users table: 
-* ID (primary key)
-* First Name (text string)
-* Last Name (text string)
-* Email (text string)
-* Pass hash 
+* ID (primary key), integer, not null
+* Username (text string), not null, unique
+* First Name (text string), not null
+* Last Name (text string), not null
+* Email (text string), not null, unique
+* Pass hash, not null 
 
 Posts table: 
 * By User (foreign key to users ID)
