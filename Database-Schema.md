@@ -31,11 +31,10 @@ Likes table:
 | created at  | datetime  | not null                             |
 | updated at  | datetime  | not null                             |
 
-keywords table:
+Keywords table:
 | Column Name | Data Type | Details                              |
 |-------------|-----------|--------------------------------------|
 | ID (pk)     | integer   | not null, primary key                |
-| post id     | integer   | not null, foreign key to posts table |
 | keyword     | string    | not null, unique                     |
 | created at  | datetime  | not null                             |
 | updated at  | datetime  | not null                             |
