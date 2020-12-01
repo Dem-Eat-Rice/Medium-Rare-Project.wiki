@@ -43,7 +43,7 @@ Keywords-Posts table:
 | Column Name | Data Type | Details                              |
 |-------------|-----------|--------------------------------------|
 | ID (pk)     | integer   | not null, primary key                |
-| keywordId     | string    | not null, unique                     |
-| postId     | string    | not null, unique                     |
+| keywordId   | string    | not null, foreign key                |
+| postId      | string    | not null, foreign key                |
 | created at  | datetime  | not null                             |
 | updated at  | datetime  | not null                             |
