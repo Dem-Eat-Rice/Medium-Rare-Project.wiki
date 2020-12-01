@@ -31,19 +31,19 @@ Likes table:
 | created at  | datetime  | not null                             |
 | updated at  | datetime  | not null                             |
 
-Keywords table:
+Tag table:
 | Column Name | Data Type | Details                              |
 |-------------|-----------|--------------------------------------|
 | ID (pk)     | integer   | not null, primary key                |
-| keyword     | string    | not null, unique                     |
+| tag         | string    | not null, unique                     |
 | created at  | datetime  | not null                             |
 | updated at  | datetime  | not null                             |
 
-Keywords-Posts table:
+Tag-Posts table:
 | Column Name | Data Type | Details                              |
 |-------------|-----------|--------------------------------------|
 | ID (pk)     | integer   | not null, primary key                |
-| keywordId   | string    | not null, foreign key                |
+| tagId       | string    | not null, foreign key                |
 | postId      | string    | not null, foreign key                |
 | created at  | datetime  | not null                             |
 | updated at  | datetime  | not null                             |
