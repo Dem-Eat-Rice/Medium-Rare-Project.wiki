@@ -39,11 +39,11 @@ Tags table:
 | created at  | datetime  | not null                             |
 | updated at  | datetime  | not null                             |
 
-Tag-Post table:
+TagPosts table:
 | Column Name | Data Type | Details                              |
 |-------------|-----------|--------------------------------------|
 | ID (pk)     | integer   | not null, primary key                |
-| tagId       | string    | not null, foreign key                |
-| postId      | string    | not null, foreign key                |
+| tagId       | integer    | not null, foreign key to tags table |
+| postId      | integer    | not null, foreign key to posts table|
 | created at  | datetime  | not null                             |
 | updated at  | datetime  | not null                             |
