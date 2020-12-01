@@ -35,8 +35,6 @@ Search bar, and a search button. User will be able to select what type of search
 Users first name, users last name, favorite tags, bio section, edit profile button, and a delete profile button
 * API Routes Used
     * GET /api/users
-    * PUT /api/users
-    * DELETE /api/users
-
-# /home
-  -has top 10 stories
+    * PUT /api/users/:id
+    * DELETE /api/users/:id
+    * DELETE /api/session
