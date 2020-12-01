@@ -4,9 +4,9 @@ Users table:
 | Column Name     | Data Type | Details               |
 |-----------------|-----------|-----------------------|
 | ID (pk)         | integer   | not null, primary key |
-| username        | string    | not null, unique      |
-| first name      | string    | not null              |
-| last name       | string    | not null              |
+| username        | string(15)| not null, unique      |
+| first name      | string(20)| not null              |
+| last name       | string(20)| not null              |
 | email           | string    | not null, unique      |
 | hashed password | string    | not null              |
 | created at      | datetime  | not null              |
