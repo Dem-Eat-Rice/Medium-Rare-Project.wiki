@@ -18,7 +18,7 @@ Posts table:
 | ID (pk)     | integer   | not null, primary key                |
 | author ID   | integer   | not null, foreign key to users table |
 | title       | string    | not null                             |
-| body        | text box  | not null                             |
+| body        | text      | not null                             |
 | created at  | datetime  | not null                             |
 | updated at  | datetime  | not null                             |
 
