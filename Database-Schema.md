@@ -31,7 +31,7 @@ Likes table:
 | created at  | datetime  | not null                             |
 | updated at  | datetime  | not null                             |
 
-Tag table:
+Tags table:
 | Column Name | Data Type | Details                              |
 |-------------|-----------|--------------------------------------|
 | ID (pk)     | integer   | not null, primary key                |
@@ -39,7 +39,7 @@ Tag table:
 | created at  | datetime  | not null                             |
 | updated at  | datetime  | not null                             |
 
-Tag-Posts table:
+Tag-Post table:
 | Column Name | Data Type | Details                              |
 |-------------|-----------|--------------------------------------|
 | ID (pk)     | integer   | not null, primary key                |
