@@ -36,6 +36,6 @@ keywords table:
 |-------------|-----------|--------------------------------------|
 | ID (pk)     | integer   | not null, primary key                |
 | post id     | integer   | not null, foreign key to posts table |
-| keywords    | sting     | not null                             |
+| keyword    | string     | not null                             |
 | created at  | datetime  | not null                             |
 | updated at  | datetime  | not null                             |
