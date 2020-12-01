@@ -38,3 +38,12 @@ Keywords table:
 | keyword     | string    | not null, unique                     |
 | created at  | datetime  | not null                             |
 | updated at  | datetime  | not null                             |
+
+Keywords-Posts table:
+| Column Name | Data Type | Details                              |
+|-------------|-----------|--------------------------------------|
+| ID (pk)     | integer   | not null, primary key                |
+| keyword     | string    | not null, unique                     |
+| keyword     | string    | not null, unique                     |
+| created at  | datetime  | not null                             |
+| updated at  | datetime  | not null                             |
