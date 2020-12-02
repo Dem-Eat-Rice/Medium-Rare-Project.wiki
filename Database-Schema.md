@@ -39,14 +39,6 @@ Tags table:
 | created at  | datetime  | not null                             |
 | updated at  | datetime  | not null                             |
 
-Comments table:
-| Column Name | Data Type | Details                              |
-|-------------|-----------|--------------------------------------|
-| ID (pk)     | integer   | not null, primary key                |
-| comment     | text      | not null,                            |
-| created at  | datetime  | not null                             |
-| updated at  | datetime  | not null                             |
-
 TagPosts table:
 | Column Name | Data Type | Details                              |
 |-------------|-----------|--------------------------------------|
@@ -56,11 +48,11 @@ TagPosts table:
 | created at  | datetime  | not null                             |
 | updated at  | datetime  | not null                             |
 
-CommentPosts table:
+Comments table:
 | Column Name | Data Type | Details                              |
 |-------------|-----------|--------------------------------------|
 | ID (pk)     | integer   | not null, primary key                |
-| commentId   | integer   | not null, foreign key to tags table  |
+| comment.    | text      | not null  |
 | postId      | integer   | not null, foreign key to posts table |
 | userId      | integer   | not null, foreign key to users table |
 | created at  | datetime  | not null                             |
