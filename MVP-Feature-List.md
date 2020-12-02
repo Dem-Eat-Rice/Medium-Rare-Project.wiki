@@ -8,6 +8,8 @@
 * Allows users to post comment on stories.
 * Allows users to delete their comment.
 * Allows users to edit their comment.
+***
+
 ## 3. Follows and feed
 * Allows users to follow an author.
 * Allows users to follow specific tags.
