@@ -17,6 +17,6 @@
 ## 4. Likes
 * Allows users to like stories.
 * Allows users to like authors.
-* 
+* Allows users to see their total likes.
 ## Bonus: Topics/categories - Users can search for other users AND stories
 ## Bonus: Bookmarks - Last viewed articles
