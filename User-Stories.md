@@ -5,11 +5,10 @@ As a user who is not logged in, I want to be able to log in using a form located
 * Will the user use an email or username to login?
     * User will login using a username combined with a password
 * What routes will we use to login?
-    * User will login through /login
+    * User will login through users/login
 * Where should the user be redirected after logging in?
     * User will be redirected to /stories
-* What happens if the user doesn't exist yet?
-    * The message "sign up sucka" will appear with an a link to /sign-up
+
 
 ### Acceptance Criteria
 1. Given I am a user that is not logged in and
@@ -33,7 +32,7 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 1. Given that I'm a user who has not signed up yet and
     *When I'm on the /signup route
     *Then there will be a signup form with an email, username, and password field and a "Submit" button to submit the form.
-2. When I try to fill out the form with an email or username that already exists with a valid password and press Enter or press the "Sign Up" button
+2. When I try to fill out the form with an email or username that already exists with a valid password and press Enter or press the "Submit" button
     *Then at the top of the form, I will see a message User with that email or username already exists.
 3. When I try to fill out the form with a valid email, username, and password and press Enter or press the "Sign Up" button
     *Then I will be redirected to the homepage at the / route. 
@@ -101,7 +100,8 @@ As a logged in user, I want to delete stories that belong to me.
     * User will navigate to /my-stories 'a' link in the navbar to delete stories or have the option to delete if their story is viewable on the main /stories route.
 
 ### Acceptance Criteria
-1.
-    
+1. Given that I'm a logged in user
+    *When I try to delete my post
+    *Then the post will be deleted from the database
 
 
