@@ -20,14 +20,23 @@ As a user who is not logged in, I want to be able to log in using a form located
 
 
 ## Sign up
+As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access Medium Rare.
 
 ### Questions
-* "   "
-    * "   "
+* Will the user enter a username and an email address to signup?
+* Will we confirm their password during signup?
+* What routes should we use for signup?
+* Where should the user be redirected after signup?
+    
 
 ### Acceptance Criteria
-1. "   "
-    * "   "
+1. Given that I'm a user who has not signed up yet and
+    *When I'm on the /signup route
+    *Then there will be a signup form with an email, username, and password field and a "Submit" button to submit the form.
+2. When I try to fill out the form with an email or username that already exists with a valid password and press Enter or press the "Sign Up" button
+    *Then at the top of the form, I will see a message User with that email or username already exists.
+3. When I try to fill out the form with a valid email, username, and password and press Enter or press the "Sign Up" button
+    *Then I will be redirected to the homepage at the / route. 
 
 
 
