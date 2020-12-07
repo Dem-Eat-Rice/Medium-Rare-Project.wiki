@@ -13,7 +13,7 @@ As a user who is not logged in, I want to be able to log in using a form located
 ### Acceptance Criteria
 1. Given I am a user that is not logged in and
     * When I'm on the /login route
-    * Then there will be a login form with an email and password field and a "Login" button to submit the form.
+    * Then there will be a login form with an email and password field and a "Submit" button to submit the form.
     
 
 
